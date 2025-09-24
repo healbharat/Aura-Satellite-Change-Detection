@@ -1,0 +1,5 @@
+{
+  "name": "Aura: Satellite Change Detection",
+  "description": "A robust, scalable platform for proactive monitoring and alerting on user-defined Areas of Interest (AOIs) using multi-temporal satellite imagery. It features AI-powered analysis to distinguish anthropogenic changes from natural fluctuations.",
+  "requestFramePermissions": []
+}
